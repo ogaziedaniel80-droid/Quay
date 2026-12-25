@@ -1,20 +1,15 @@
 {
   "targets": {
     "api": {
-      "consecutiveFailures": 0,
-      "lastStatus": "up",
-      "lastCheckedAt": "2026-12-24T20:18:20.220Z",
+      "consecutiveFailures": 1,
+      "lastStatus": "down",
+      "lastCheckedAt": "2026-12-25T00:22:49.640Z",
       "today": {
-        "date": "2026-12-24",
-        "up": 1,
-        "down": 3
+        "date": "2026-12-25",
+        "up": 0,
+        "down": 1
       },
       "history": [
-        {
-          "date": "2026-09-25",
-          "up": 1,
-          "down": 5
-        },
         {
           "date": "2026-09-26",
           "up": 4,
@@ -459,25 +454,25 @@
           "date": "2026-12-23",
           "up": 0,
           "down": 4
+        },
+        {
+          "date": "2026-12-24",
+          "up": 1,
+          "down": 3
         }
       ],
-      "lastError": null
+      "lastError": "This operation was aborted"
     },
     "web": {
       "consecutiveFailures": 0,
       "lastStatus": "up",
-      "lastCheckedAt": "2026-12-24T20:18:20.323Z",
+      "lastCheckedAt": "2026-12-25T00:22:49.857Z",
       "today": {
-        "date": "2026-12-24",
-        "up": 4,
+        "date": "2026-12-25",
+        "up": 1,
         "down": 0
       },
       "history": [
-        {
-          "date": "2026-09-25",
-          "up": 6,
-          "down": 0
-        },
         {
           "date": "2026-09-26",
           "up": 7,
@@ -920,6 +915,11 @@
         },
         {
           "date": "2026-12-23",
+          "up": 4,
+          "down": 0
+        },
+        {
+          "date": "2026-12-24",
           "up": 4,
           "down": 0
         }
@@ -927,20 +927,15 @@
       "lastError": null
     },
     "synthetic": {
-      "consecutiveFailures": 1351,
+      "consecutiveFailures": 1352,
       "lastStatus": "down",
-      "lastCheckedAt": "2026-12-24T20:18:20.387Z",
+      "lastCheckedAt": "2026-12-25T00:23:04.857Z",
       "today": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "up": 0,
-        "down": 4
+        "down": 1
       },
       "history": [
-        {
-          "date": "2026-09-25",
-          "up": 0,
-          "down": 6
-        },
         {
           "date": "2026-09-26",
           "up": 0,
@@ -1385,9 +1380,14 @@
           "date": "2026-12-23",
           "up": 0,
           "down": 4
+        },
+        {
+          "date": "2026-12-24",
+          "up": 0,
+          "down": 4
         }
       ],
-      "lastError": "POST https://quay-api.onrender.com/links -> HTTP 401 (expected 201)"
+      "lastError": "This operation was aborted"
     }
   }
 }
