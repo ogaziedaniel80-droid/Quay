@@ -1,13 +1,13 @@
 {
   "targets": {
     "api": {
-      "consecutiveFailures": 5,
+      "consecutiveFailures": 6,
       "lastStatus": "down",
-      "lastCheckedAt": "2027-01-01T06:39:18.628Z",
+      "lastCheckedAt": "2027-01-01T15:23:16.246Z",
       "today": {
         "date": "2027-01-01",
         "up": 0,
-        "down": 2
+        "down": 3
       },
       "history": [
         {
@@ -461,15 +461,15 @@
           "down": 3
         }
       ],
-      "lastError": "This operation was aborted"
+      "lastError": "https://quay-api.onrender.com/health -> HTTP 429"
     },
     "web": {
       "consecutiveFailures": 0,
       "lastStatus": "up",
-      "lastCheckedAt": "2027-01-01T06:39:18.831Z",
+      "lastCheckedAt": "2027-01-01T15:23:16.352Z",
       "today": {
         "date": "2027-01-01",
-        "up": 2,
+        "up": 3,
         "down": 0
       },
       "history": [
@@ -927,13 +927,13 @@
       "lastError": null
     },
     "synthetic": {
-      "consecutiveFailures": 1381,
+      "consecutiveFailures": 1382,
       "lastStatus": "down",
-      "lastCheckedAt": "2027-01-01T06:39:33.832Z",
+      "lastCheckedAt": "2027-01-01T15:23:16.368Z",
       "today": {
         "date": "2027-01-01",
         "up": 0,
-        "down": 2
+        "down": 3
       },
       "history": [
         {
@@ -1387,7 +1387,7 @@
           "down": 3
         }
       ],
-      "lastError": "This operation was aborted"
+      "lastError": "POST https://quay-api.onrender.com/links -> HTTP 429 (expected 201)"
     }
   }
 }
